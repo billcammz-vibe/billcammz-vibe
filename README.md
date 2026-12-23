@@ -4,6 +4,8 @@ I build AI apps that read documents, show their sources, and leave the final dec
 
 I'm looking for a junior role as an **AI engineer, AI automation developer or software developer**.
 
+**Contact:** [LinkedIn](https://www.linkedin.com/in/john-gabriel-albano-566861155/)
+
 ## Projects
 
 ### [Deal Desk Agent](https://github.com/billcammz-vibe/deal-desk-agent)
